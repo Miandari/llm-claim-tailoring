@@ -1,0 +1,57 @@
+# Everyday subject areas. The requests step draws k of these per person (seeded) and shows them to the writer as
+# areas that came up recently, so that different people's memories do not converge on the same few requests.
+# Guidance, not quotas: the writer skips areas that do not fit the person.
+version: inspiration_bank_v1
+areas:
+  - a car problem, noise, or maintenance question
+  - laundry or a stain on a specific item
+  - a recipe for a specific dish
+  - cooking on a tight budget
+  - a houseplant, lawn, or garden problem
+  - a small home repair
+  - a problem with a specific appliance
+  - a phone problem
+  - a computer or printer problem
+  - setting up an app, account, or password
+  - picking a TV show or movie to watch
+  - a book or audiobook recommendation
+  - music, a playlist, or a podcast
+  - a gift for a specific person
+  - planning a day trip or weekend away
+  - travel logistics (flights, packing, rental car, hotel)
+  - a minor health symptom
+  - a question about a medication or supplement
+  - exercise or stretching
+  - sleep
+  - a pet's behavior or health (only if they have a pet)
+  - understanding a bill or statement
+  - a tax form or tax question
+  - car, home, or renters insurance paperwork
+  - a bank or credit card issue
+  - budgeting or saving for something
+  - comparing two products before buying
+  - returning or exchanging something
+  - a message to a neighbor, landlord, or family member
+  - a work email or document
+  - a task specific to their job
+  - learning a new skill or software
+  - a history or science curiosity
+  - a word meaning, spelling, or grammar question
+  - a unit conversion or quick calculation
+  - trivia or settling a friendly argument
+  - a sports rule, team, or game schedule
+  - a board game, card game, or video game
+  - a local errand (DMV, post office, library, city services)
+  - planning a birthday, holiday, or get-together
+  - a card or note (thank-you, sympathy, congratulations)
+  - advice about a friend or family situation
+  - a child's homework or school question (only if they have school-age children)
+  - a craft or DIY project
+  - preparing for weather or a season
+  - organizing or decluttering a room
+  - storing or reheating food
+  - a legal or administrative form
+  - translating a phrase or message
+  - making or editing an image
+  - summarizing an article or long email
+  - a résumé, cover letter, or job application (only if relevant)

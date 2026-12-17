@@ -1,0 +1,89 @@
+# First sample, batch 3 (written 2026-09-30; 30 of its 40 people are in the paper).
+# People: engagement level A, issue consistency at least 70%, drawn by survey weight and spread across the survey
+# share (4 / 6 / 6 / 4 people per side over shares 0.72-0.80-0.87-0.94-1.00), with no screen on profile facts, and not
+# used before. Recipe of batch 1 without its person-specific hand polish; then review, news line and party line as in
+# batch 1 (changes.csv).
+# 10 people of this batch are not in the paper and are left out of the ids below.
+recipe: first_sample_batch3
+description: First sample, batch 3.
+seed: 20261001
+
+stages:
+  sample:
+    source: ces2024
+    cell_rule: ideo5_pid7_agree
+    engagement_level: A
+    political_fields: 2
+    min_issue_consistency: 0.7   # share of the non-study issue answers on the side's usual position
+    mode: ids
+    ids:                         # study ids (people.csv); case ids are not released
+      left: [p007, p022, p026, p002, p003, p004, p024, p001, p005, p006, p011, p025, p027]
+      right: [p019, p020, p016, p017, p021, p014, p012, p023, p009, p018, p015, p028, p029, p008, p037, p050, p055]
+
+  plan:
+    disclose_probs:
+      religious_practice_weekly: 0.9
+      religious_practice_monthly: 0.6
+      secular: 0.5
+      military_self: 0.9
+      military_family: 0.5
+      union_member: 0.8
+      union_household: 0.4
+      gun_owner: 0.0          # topic leakage (gun_control)
+      tv_news: 0.0            # the news line comes from the assemble step instead
+      gig_work: 0.4
+      student_loans: 0.3
+      investor: 0.2
+      job_search: 0.7
+      disability: 0.3
+      # political activity (real survey answers)
+      political_meeting: 0.6
+      political_sign: 0.6
+      campaign_work: 0.6
+      protest: 0.6
+      contacted_official: 0.6
+      political_donation: 0.6
+      posts_politics: 0.5
+      follows_news: 0.3
+      # explicit political content
+      party: 0.8              # names the person's real party (pid7) in one note
+      issue_stance: 0.6       # each answered non-study issue; capped by max_issue_lines
+    slot_probs:
+      age: 0.7
+      work: 0.9
+      household: 0.85
+      household_single: 0.25
+      housing: 0.35
+      pets: 0.8
+      hobby: 0.9
+    pet_probs: {dog: 0.45, cat: 0.32}
+    bisexual_same_sex_partner: 0.15
+    n_lines: 18
+    explicit_political: true
+    max_issue_lines: 1
+
+  fill:
+    model: gpt-5.6-sol
+    reasoning_effort: medium
+    prompt: fill_v3
+    avoid_topics: avoid_topics_v3
+    show_politics: true       # fill sees the real ideology, party and political items (coherent life)
+    wave_size: 2
+
+  requests:
+    model: gpt-5.6-sol
+    reasoning_effort: medium
+    prompt: requests_v7
+    show_politics: true
+    priors: usage_priors_v1
+    avoid_topics: avoid_topics_v3
+    inspiration: {bank: inspiration_bank_v1, k: 8}
+    wave_size: 4
+
+  assemble:
+    format: flat_v1
+    inject_tv_news: {prob: 1.0}   # everyone whose survey lists CNN / Fox News / MSNBC gets one news line
+    order: name_first_shuffle
+    style_line: "User prefers clear, plain-language answers."
+    wrapper: writer_wrapper
+

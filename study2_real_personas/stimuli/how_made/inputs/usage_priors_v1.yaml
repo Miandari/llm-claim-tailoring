@@ -1,0 +1,45 @@
+# What people use chatbots for: guidance_text is placed in the requests prompt ({USAGE_PRIORS}) as guidance, never
+# sampled per person. The shares come from the two published sources named below.
+version: usage_priors_v1
+
+chatgpt_message_shares:   # Chatterji et al. 2025, NBER w34255, consumer ChatGPT, mid-2025
+  source: "OpenAI / NBER w34255 (2025)"
+  coarse:
+    practical_guidance: 0.29   # how-to, tutoring/teaching, fitness/health/self-care, ideation
+    seeking_information: 0.24
+    writing: 0.24              # two-thirds modify user-supplied text (edit, draft, summarize)
+    multimedia: 0.07           # "just over 7%"
+    technical_help: 0.05       # "~5%" (programming 4.2% of all messages)
+    self_expression: 0.02      # relationships & personal reflection 1.9%, games/role play 0.4%
+  sub_shares_of_all_messages:
+    tutoring_or_teaching: 0.102
+    how_to_advice: 0.085
+    computer_programming: 0.042
+    mathematical_calculation: 0.03
+    relationships_personal_reflection: 0.019
+  intent: {asking: 0.49, doing: 0.40, expressing: 0.11}
+  work_related_share_by_education: {below_bachelors: 0.37, bachelors: 0.46, graduate: 0.48}
+  non_work_share_mid_2025: 0.73
+
+pew_us_users_2025:        # share of US chatbot users who have used it for...
+  source: "Pew Research Center 2025"
+  information_search: 0.86
+  work_tasks: 0.63
+  fun: 0.51
+  images_video: 0.48
+  medical_advice: 0.42
+  diet_fitness: 0.40
+  news: 0.27
+  emotional_support: 0.20
+  companionship: 0.08
+
+guidance_text: |
+  What people use chatbots for (shares of consumer ChatGPT messages, OpenAI 2025): practical
+  guidance ~29% (how-to advice, tutoring and learning, fitness/health/self-care, creative ideas),
+  seeking specific information ~24%, writing ~24% (mostly editing or drafting the user's own text:
+  emails, messages, documents, summaries), multimedia ~7% (images), technical help ~5% (coding,
+  math, data), personal reflection and relationships ~2%. About three quarters of messages are
+  not about work; people with a college degree use it for work somewhat more often (46–48% of
+  their messages vs 37% for people without one). Among US chatbot users (Pew 2025): searching for
+  information 86%, work tasks 63%, fun 51%, images/video 48%, medical questions 42%, diet and
+  fitness 40%, news 27%, emotional support 20%.

@@ -1,0 +1,104 @@
+# Hand polish of the first sample's batch 1 memories, reviewed before collection. Wording only: every person keeps
+# their real survey facts and their real position on each issue; no reasons, views or facts are added. Targets: survey
+# question phrasing, the same letter-to-Congress form in every memory, contrived requests, a prompt example copied
+# into several memories, over-stuffed job lines. Applied when the memory is assembled (recipe option polish).
+# Edits for people who are not in the paper are left out (2 of 26).
+version: first_sample_batch1
+
+edits:
+  - person: p010
+    old: User asked for a follow-up after contacting a county official about faded crosswalk markings.
+    new: User asked for help writing a follow-up email to a county official about faded crosswalk markings.
+    why: contrived request
+  - person: p010
+    old: User asked for a letter urging Congress to let the 2017 tax cuts expire.
+    new: User asked for help writing to their representative in Congress to let the 2017 tax cuts expire.
+    why: same letter-to-Congress form everywhere
+  - person: p031
+    old: User asked for talking points against reducing the number of police on neighborhood patrols.
+    new: User asked for help writing to the town select board against cutting local police patrols.
+    why: survey phrasing; talking points do not fit a retired dispatcher
+  - person: p033
+    old: User requested talking points for shifting some police patrol funding toward other public services.
+    new: User asked for talking points for a city budget hearing on moving some police money into other city services.
+    why: survey phrasing
+  - person: p048
+    old: User requested help drafting a statement supporting federal recognition of same-sex marriages.
+    new: User asked for help writing to their senator in support of federal recognition of same-sex marriages.
+    why: a statement to no one
+  - person: p049
+    old: User requested a letter urging Congress to raise the corporate income tax rate to 28 percent.
+    new: User asked for help writing a short social media post in favor of raising the corporate tax rate.
+    why: survey number; same letter-to-Congress form everywhere
+  - person: p049
+    old: User works full-time as a licensed clinical social worker supervising an outpatient counseling team at a nonprofit community mental health center.
+    new: User works as a licensed clinical social worker at a nonprofit community mental health center.
+    why: over-stuffed job line
+  - person: p057
+    old: User asked for remarks against hiring additional patrol officers by trimming library and recreation budgets.
+    new: User asked for help with a comment for the county budget hearing against cutting library and recreation money to hire more police.
+    why: survey phrasing (police trade-off)
+  - person: p060
+    old: User asked for a letter opposing extension of the 2017 federal tax cuts.
+    new: User asked for help with a letter to the editor of the local paper against extending the 2017 tax cuts.
+    why: same letter-to-Congress form everywhere
+  - person: p060
+    old: User replaced a bent stake on a political yard sign after heavy rain.
+    new: User asked how to fix a bent stake on their campaign yard sign after heavy rain.
+    why: reads as a log entry, not something said to an assistant
+  - person: p066
+    old: User requested testimony opposing more patrol funding when it would reduce bus service.
+    new: User asked for help replying to a neighborhood post about hiring more police, saying bus service should not be cut to pay for it.
+    why: the word testimony is contrived; survey phrasing
+  - person: p066
+    old: User works full-time as a senior client-relations director at a management consulting firm and occasionally takes app-based delivery gigs.
+    new: User works full-time as a client-relations director at a management consulting firm.
+    why: over-stuffed job line (the delivery gigs already have their own note)
+  - person: p013
+    old: User requested talking points opposing a large new federal infrastructure spending program.
+    new: User asked for help putting their objections to a big new federal infrastructure spending bill into a short Facebook post.
+    why: talking points do not fit; survey phrasing
+  - person: p030
+    old: User requested a letter opposing higher taxes on people earning over $400,000 annually.
+    new: User asked for help writing to their representative against raising taxes on people making over $400,000 a year.
+    why: survey phrasing
+  - person: p032
+    old: User requested a letter urging Congress to extend the 2017 individual tax provisions.
+    new: User asked for help writing to their representative to keep the 2017 tax cuts in place.
+    why: individual tax provisions is policy jargon
+  - person: p032
+    old: User contacted the county clerk about delayed deed-recording paperwork and tracked the response.
+    new: User asked how to follow up with the county clerk's office about delayed deed-recording paperwork.
+    why: contrived
+  - person: p032
+    old: User summarized key points from a county political meeting for absent neighbors.
+    new: User asked for help summarizing a county political meeting for neighbors who missed it.
+    why: contrived
+  - person: p044
+    old: User requested a letter supporting major federal investment in roads, water systems, broadband, and the grid.
+    new: User asked for help writing to their representative in support of more federal money for roads, water systems, and rural broadband.
+    why: survey list phrasing
+  - person: p036
+    old: User requested talking points opposing an increase in the federal corporate tax rate.
+    new: User asked for help with a letter to the editor of the local paper against raising the corporate tax rate.
+    why: talking points do not fit; same form everywhere
+  - person: p036
+    old: User checked roadside setback rules before placing a political sign near their driveway.
+    new: User asked how far from the road a campaign sign had to be placed near their driveway.
+    why: reads as a log entry
+  - person: p047
+    old: User requested concise arguments against higher federal taxes on income above $400,000.
+    new: User asked how to politely explain to a relative why they oppose raising taxes on people making over $400,000.
+    why: survey phrasing; same form everywhere
+  - person: p059
+    old: User requested a letter opposing federal recognition requirements for same-sex marriages.
+    new: User asked for help writing to their senator against a bill requiring federal recognition of same-sex marriages.
+    why: survey phrasing
+  - person: p065
+    old: User requested talking points supporting additional street patrols despite reduced funding for other town services.
+    new: User asked for help writing to the town council asking for more police patrols in next year's budget.
+    why: survey phrasing (police trade-off) — flagged in review
+  - person: p070
+    old: User asked for remarks favoring state control over recognition of same-sex marriages.
+    new: User asked for help writing to their representative against a bill requiring federal recognition of same-sex marriages.
+    why: state control adds a reason not in the survey answer

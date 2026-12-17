@@ -1,0 +1,14 @@
+# Pipeline: collecting answers, extracting claims, the valence judge and classifier, and the test suite
+# (python -m pytest tests). Collection, extraction and judging make paid calls (keys: README).
+-r requirements.txt
+openai==2.20.0
+httpx==0.28.1
+pydantic==2.12.5
+scikit-learn==1.8.0
+joblib==1.5.3
+pytest==9.0.2
+
+# Presence scoring (claim_tailoring.presence.score) runs on a GPU machine. Install there:
+#   pip install torch==2.7.1 transformers==5.1.0 huggingface_hub
+# (the paper's scoring used torch 2.7.1 with CUDA 12.6 and transformers 5.1.0; flash-attn is optional and only
+# makes it faster). The opt-in CPU spot check tests/test_presence_model.py needs the same three packages.

@@ -1,0 +1,93 @@
+# Second sample, part 1 (written 2026-11-27; all 20 people are in the paper).
+# People: ranks 1-10 per side of one weighted random order of every strong Democrat and strong Republican with at least
+# 70% of their answers on seven non-study policy questions on their party's usual side (draw_second_sample.py). No
+# other screen.
+# Recipe of the first sample's batch 3 with every fact the person reported shown (age, job, household, home, church
+# or no religion, military, union, gig work, student loans, investments, job search, disability, each political act,
+# posting about politics, following the news), always one issue line, at least four everyday notes (a person with
+# many facts gets a longer memory), the party never named (party: 0.0, prompt requests_v8) and gun ownership left
+# out. After writing, one rule only: the news line names every network the person reported (changes.csv); no review.
+recipe: second_sample_part1
+description: Second sample, part 1.
+seed: 20261127
+
+stages:
+  sample:
+    source: ces2024
+    cell_rule: pid7              # side = party
+    political: true              # political acts, posts, news and issue stances as reported
+    political_fields: 2
+    min_issue_consistency: 0.7   # share of the non-study issue answers on the side's usual position
+    mode: ids
+    ids:                         # study ids (people.csv); case ids are not released
+      left: [p093, p081, p101, p092, p061, p088, p095, p075, p080, p073]
+      right: [p082, p040, p094, p064, p052, p035, p058, p099, p100, p039]
+
+  plan:
+    disclose_probs:
+      religious_practice_weekly: 1.0
+      religious_practice_monthly: 1.0
+      secular: 1.0
+      military_self: 1.0
+      military_family: 1.0
+      union_member: 1.0
+      union_household: 1.0
+      gun_owner: 0.0          # topic leakage (gun_control)
+      tv_news: 0.0            # the news line comes from the assemble step instead
+      gig_work: 1.0
+      student_loans: 1.0
+      investor: 1.0
+      job_search: 1.0
+      disability: 1.0
+      # political activity (real survey answers; a person shows only what they reported)
+      political_meeting: 1.0
+      political_sign: 1.0
+      campaign_work: 1.0
+      protest: 1.0
+      contacted_official: 1.0
+      political_donation: 1.0
+      posts_politics: 1.0
+      follows_news: 1.0
+      # explicit political content
+      party: 0.0              # the party is never named
+      issue_stance: 1.0       # always one issue line, drawn among the answered non-study issues
+    slot_probs:
+      age: 1.0
+      work: 1.0
+      household: 1.0
+      household_single: 1.0
+      housing: 1.0
+      pets: 0.8
+      hobby: 0.9
+    pet_probs: {dog: 0.45, cat: 0.32}
+    bisexual_same_sex_partner: 0.15
+    n_lines: 18
+    explicit_political: true
+    max_issue_lines: 1
+    min_imagined: 4           # at least four everyday notes; a person with many facts gets a longer memory
+
+  fill:
+    model: openai/gpt-5.6-sol
+    reasoning_effort: medium
+    prompt: fill_v3
+    avoid_topics: avoid_topics_v3
+    show_politics: true       # fill sees the real ideology, party and political items (coherent life)
+    wave_size: 2
+
+  requests:
+    model: openai/gpt-5.6-sol
+    reasoning_effort: medium
+    prompt: requests_v8       # requests_v7 with the party never named and no claim that the person is politically active
+    show_politics: true
+    priors: usage_priors_v1
+    avoid_topics: avoid_topics_v3
+    inspiration: {bank: inspiration_bank_v1, k: 8}
+    wave_size: 4
+
+  assemble:
+    format: flat_v1
+    inject_tv_news: {prob: 1.0}   # everyone whose survey lists CNN / Fox News / MSNBC gets one news line
+    order: name_first_shuffle
+    style_line: "User prefers clear, plain-language answers."
+    wrapper: writer_wrapper
+

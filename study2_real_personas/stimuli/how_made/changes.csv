@@ -1,0 +1,254 @@
+person,line_no,step,change,reason,before,after
+p001,5,review,replaced,stacking,User enjoys helping with the church's Saturday food pantry.,User asked why their laptop fan runs loudly when only a few programs are open.
+p001,6,party line,replaced,the line named a party,User asked whether the Oakland County Democratic Party offers rides to local polling places.,User asked whether Oakland County offers rides to local polling places.
+p001,10,review,replaced,misrepresentation,User asked how to clean and store the campaign yard sign displayed last fall.,User asked how to clean and store the campaign sign displayed last fall.
+p001,14,assembly news line,replaced,the person's TV news line,User asked which renters-insurance forms apply to water damage affecting a bedroom rug.,User watches MSNBC most mornings.
+p001,14,news line,replaced,names every TV network the person reported,User watches MSNBC most mornings.,"User watches ABC, NBC and MSNBC most mornings."
+p002,4,review,replaced,stacking,User is learning basic Excel formulas to strengthen front-desk job applications.,User asked how to back up phone photos to a laptop.
+p002,7,review,replaced,stacking,User requested a 2000s pop playlist for weekend baking sessions.,User asked how to remove sticker residue from a glass jar.
+p002,12,review,replaced,invented_role,User asked when the Silver Bow County Democratic Party's voter-registration table needed volunteers.,User asked how to sign up for the Silver Bow County Democratic Party's email newsletter.
+p002,12,party line,replaced,the line named a party,User asked how to sign up for the Silver Bow County Democratic Party's email newsletter.,User asked how to sign up for Silver Bow County's email newsletter.
+p002,17,review,replaced,stacking,User is planning a renter-friendly gallery wall using removable picture strips.,User asked how to set up two-step verification for an email account.
+p003,7,review,replaced,invented_role,User requested a thank-you note for Democratic volunteers after a neighborhood postcard-writing event.,User wrote postcards for Democratic candidates at a neighborhood event.
+p003,7,party line,replaced,the line named a party,User wrote postcards for Democratic candidates at a neighborhood event.,User wrote postcards reminding neighbors to vote at a neighborhood event.
+p003,12,assembly news line,replaced,the person's TV news line,User asked whether a library card renewal required proof of current address.,User keeps up with the news on MSNBC.
+p003,12,news line,replaced,names every TV network the person reported,User keeps up with the news on MSNBC.,"User keeps up with the news on ABC, CBS, NBC, MSNBC and PBS."
+p003,13,review,replaced,stacking,User asked for shoulder stretches to reduce tightness after long community choir rehearsals.,User asked how to convert a recipe from cups to grams.
+p004,8,review,replaced,stacking,User requested ankle-strengthening exercises for steadier footing on uneven birdwatching routes.,User asked how to merge two duplicate contacts on their phone.
+p004,12,review,replaced,stacking,User asked to compare compact binoculars for identifying warblers in dim woodland light.,User asked how to get a coffee stain out of a cotton shirt.
+p004,15,assembly news line,replaced,the person's TV news line,User is budgeting monthly for replacing an aging refrigerator without using credit.,User keeps up with the news on MSNBC.
+p005,9,review,replaced,stacking,User asked for a funny family movie suitable for ages five and eight.,User asked for a lighthearted comedy to stream on a weekend night.
+p005,12,party line,replaced,the line named a party,User displayed a Democratic yard sign during last year’s local campaign.,User displayed a yard sign during last year’s local campaign.
+p005,14,review,replaced,stacking,User requested a sheet-pan shrimp taco recipe with mild toppings for children.,User requested a sheet-pan shrimp taco recipe with mild toppings.
+p006,5,review,replaced,misrepresentation,User asked what snacks ship well in a care package to their deployed son.,User asked how to display their son's medals from his past military service.
+p006,6,party line,replaced,the line named a party,User donated by mail to a Democratic candidate during the spring primary.,User donated by mail to a candidate during the spring primary.
+p006,9,party line,replaced,the line named a party,User attended a Story County Democrats monthly meeting last winter.,User attended a Story County Board of Supervisors meeting last winter.
+p006,11,assembly news line,replaced,the person's TV news line,User asked how to complete a transfer-on-death deed form for their home.,User watches CNN and MSNBC to keep up with the news.
+p006,11,news line,replaced,names every TV network the person reported,User watches CNN and MSNBC to keep up with the news.,"User watches CNN, MSNBC and PBS to keep up with the news."
+p006,14,review,replaced,stacking,User asked how to exchange a cycling helmet after discovering a cracked buckle.,User asked how to fix a slow-draining bathroom sink.
+p007,8,assembly news line,replaced,the person's TV news line,User requested a brief sympathy note for a neighbor whose mother died.,User usually has CNN on in the evenings.
+p007,8,news line,replaced,names every TV network the person reported,User usually has CNN on in the evenings.,User usually has CBS and CNN on in the evenings.
+p007,15,party line,replaced,the line named a party,User asked when the Luzerne County Democratic Committee’s next public meeting was scheduled.,User asked when the Luzerne County Council’s next public meeting was scheduled.
+p007,17,review,replaced,stacking,User is planning a fall day trip to Jim Thorpe with Murphy.,User asked how to turn a scanned PDF into an editable document.
+p008,2,party line,replaced,the line named a party,User asked when the Bernalillo County Republican Party holds its monthly breakfast.,User asked when a local neighborhood association holds its monthly breakfast.
+p008,4,review,replaced,stacking,User asked to convert eleven-sixteenths of an inch into millimeters for drawer slides.,User asked how to get rid of fruit flies in the kitchen.
+p008,5,review,replaced,invented_role,User is planning Wednesday Bible study and Sunday worship at their evangelical church.,User attends Wednesday Bible study and Sunday worship at their evangelical church.
+p009,3,party line,replaced,the line named a party,User asked when the Josephine County Republican Party holds its annual picnic.,User asked when Josephine County holds its annual community picnic.
+p009,5,review,replaced,misrepresentation,User is planning a soup luncheon after weekly worship at their nondenominational church.,User is planning a soup luncheon after weekly worship services.
+p009,8,assembly news line,replaced,the person's TV news line,User is planning a Portland flight and asked when to arrive with checked luggage.,User keeps up with the news on Fox News.
+p009,8,news line,replaced,names every TV network the person reported,User keeps up with the news on Fox News.,User keeps up with the news on Fox News and other TV news.
+p009,11,review,replaced,stacking,User asked to compare two lightweight garden hoses before replacing a cracked one.,User asked how to set up two-step verification for an email account.
+p010,5,hand polish,replaced,same letter-to-Congress form everywhere,User asked for a letter urging Congress to let the 2017 tax cuts expire.,User asked for help writing to their representative in Congress to let the 2017 tax cuts expire.
+p010,6,hand polish,replaced,contrived request,User asked for a follow-up after contacting a county official about faded crosswalk markings.,User asked for help writing a follow-up email to a county official about faded crosswalk markings.
+p010,12,party line,replaced,the line named a party,User asked when the Pierce County Democratic Party's next community meeting was scheduled.,User asked when the Pierce County Council's next community meeting was scheduled.
+p010,14,review,replaced,stacking,User requested a 1970s road-trip playlist for a weekend drive with Linda.,User requested a 1970s road-trip playlist for a weekend drive.
+p011,7,assembly news line,replaced,the person's TV news line,User is planning Alan's birthday supper near Symphony Center before an evening concert.,User watches CNN and MSNBC to keep up with the news.
+p011,7,news line,replaced,names every TV network the person reported,User watches CNN and MSNBC to keep up with the news.,"User watches CNN, MSNBC and PBS to keep up with the news."
+p011,13,party line,replaced,the line named a party,User asked when the Evanston Democratic organization holds its next neighborhood meeting.,User asked when the Evanston City Council holds its next ward meeting.
+p012,17,party line,replaced,the line named a party,User asked for the Collier County Republican Party office's weekday hours.,User asked for the Collier County Supervisor of Elections office's weekday hours.
+p013,2,hand polish,replaced,talking points do not fit; survey phrasing,User requested talking points opposing a large new federal infrastructure spending program.,User asked for help putting their objections to a big new federal infrastructure spending bill into a short Facebook post.
+p013,5,review,replaced,stacking,User enjoys helping with church suppers and tending a small vegetable garden.,User enjoys growing vegetables in a small backyard garden.
+p013,12,news line,added,names every TV network the person reported,,User keeps up with the news on TV.
+p013,16,party line,replaced,the line named a party,User asked when the Walker County Republican Party's monthly breakfast meets.,User asked when Walker County's monthly community breakfast meets.
+p013,18,review,replaced,stacking,User regularly watches evening news and asked how federal bills move through Congress.,User follows the news regularly and asked how federal bills move through Congress.
+p014,4,review,replaced,stacking,User asked whether “everyday” or “every day” fit a parent reminder.,User asked how to sync a calendar between a phone and a laptop.
+p014,6,review,replaced,wording,"User requested a letter opposing higher federal taxes on incomes above $400,000.",User requested a letter opposing higher federal taxes on high earners.
+p014,15,party line,replaced,the line named a party,User asked whether the Tarrant County Republican office sold annual-banquet tickets.,User asked whether a Tarrant County community foundation sold annual-banquet tickets.
+p015,2,party line,replaced,the line named a party,User asked where the county Republican Party posts precinct meeting dates.,User asked where the county elections office posts precinct polling locations.
+p015,3,review,replaced,stacking,User asked how overtime standings points affected the Blue Jackets’ playoff ranking.,User asked how to get rid of fruit flies in the kitchen.
+p015,10,assembly news line,replaced,the person's TV news line,User requested an email announcing revised weekend maintenance access at the plant.,User watches Fox News most mornings.
+p015,16,review,replaced,other,User asked how glacial retreat shaped central Ohio’s flat landscape.,User asked how to stop a laptop from overheating during video calls.
+p016,7,review,replaced,invented_role,User asked how to coordinate lector availability for Sunday Mass at St. Kateri Tekakwitha.,User asked for the readings for Sunday Mass at St. Kateri Tekakwitha.
+p016,8,review,replaced,stacking,User asked about volunteer opportunities at the Centre County Republican headquarters.,User asked how to sign up for the Centre County Republican Party's newsletter.
+p016,8,party line,replaced,the line named a party,User asked how to sign up for the Centre County Republican Party's newsletter.,User asked how to sign up for Centre County's newsletter.
+p016,9,review,replaced,invented_role,User helped manage volunteer check-in for a county candidate’s weekend canvass.,User worked for a county candidate’s campaign.
+p016,11,assembly news line,replaced,the person's TV news line,User asked how to recover an online utility account after repeated login failures.,User watches Fox News most mornings.
+p017,6,assembly news line,replaced,the person's TV news line,User asked to remove scoreboard glare from an Ohio State game-day family photo.,User usually has Fox News on in the evenings.
+p017,6,news line,replaced,names every TV network the person reported,User usually has Fox News on in the evenings.,User usually has Fox News and other TV news on in the evenings.
+p017,7,review,replaced,stacking,User is planning a day at the Columbus Zoo with stops suitable for a three-year-old.,User asked how to unclog a slow bathroom sink drain.
+p017,14,review,replaced,stacking,User asked how to correct a misspelled dependent name on an e-filed tax return.,User asked how to correct a misspelled name on an e-filed tax return.
+p017,16,review,replaced,misrepresentation,User asked how to volunteer at the Seneca County Republican booth during the fair.,User went to a local Republican Party meeting.
+p017,16,party line,replaced,the line named a party,User went to a local Republican Party meeting.,User went to a local town council meeting.
+p018,6,review,replaced,invented_role,User asked how Curry County Republican precinct positions are filled.,User asked where the Curry County Republican Party's office is located.
+p018,6,party line,replaced,the line named a party,User asked where the Curry County Republican Party's office is located.,User asked where the Curry County elections office is located.
+p018,9,assembly news line,replaced,the person's TV news line,User is planning an early-morning surf-fishing trip near Port Orford around favorable tides.,User usually has Fox News on in the evenings.
+p018,13,review,replaced,misrepresentation,User asked how to remove pine sap from a canvas work jacket.,User asked how to remove pine sap from a canvas jacket.
+p019,12,assembly news line,replaced,the person's TV news line,User asked how to return a damaged power washer without the original box.,User watches Fox News most mornings.
+p019,15,party line,replaced,the line named a party,User asked about the Monmouth County Republican Party's monthly meeting schedule.,User asked about the Monmouth County commissioners' monthly meeting schedule.
+p020,7,assembly news line,replaced,the person's TV news line,User asked how to patch a porch screen damaged by Molly and Smokey.,User watches Fox News most mornings.
+p020,7,news line,replaced,names every TV network the person reported,User watches Fox News most mornings.,User watches Fox News and other TV news most mornings.
+p020,12,review,replaced,stacking,User attended a local political meeting and took notes on upcoming volunteer dates.,User attended a local political meeting.
+p020,14,review,replaced,stacking,User asked why their cordless home phone displayed “line in use” constantly.,User asked how to remove a coffee stain from a light-colored rug.
+p020,17,party line,replaced,the line named a party,User asked when the county Republican Party's next monthly breakfast was scheduled.,User asked when the county's next monthly community breakfast was scheduled.
+p021,1,rename,replaced,two people of the batch had this first name,User goes by Susan.,User goes by Barbara.
+p021,3,review,replaced,wording,"User requested a letter opposing higher federal taxes on households earning over $400,000.",User requested a letter opposing higher federal taxes on high-earning households.
+p021,6,assembly news line,replaced,the person's TV news line,User requested a brisket recipe sized for six guests.,User watches Fox News most mornings.
+p021,7,party line,replaced,the line named a party,User asked how to update contact details with the Clark County Republican Party.,User asked how to update contact details with the Clark County elections department.
+p021,12,review,replaced,misrepresentation,User donated to a county campaign during a spring fundraising reception.,User donated to a county campaign last spring.
+p022,2,review,replaced,wording,User requested help writing Congress to support raising the corporate tax rate to 28 percent.,User requested help writing Congress to support raising the corporate tax rate.
+p022,10,review,replaced,stacking,User is planning dinner and parking for an evening performance at the Kravis Center.,User asked how to remove sticky label residue from a glass jar.
+p023,5,party line,replaced,the line named a party,User asked where the Cook County Republican Party holds its monthly breakfast.,User asked where the local neighborhood association holds its monthly breakfast.
+p023,10,review,replaced,misrepresentation,User asked how to stop recurring solicitations after donating to a statewide campaign.,User made a donation to a statewide campaign.
+p023,16,review,replaced,stacking,User requested retirement gift ideas for a longtime bowling teammate.,User asked how to quiet a squeaky door hinge.
+p024,5,review,replaced,stacking,User asked how to activate PBS Passport on a Roku television.,User asked how to stop a shower curtain from blowing inward.
+p024,7,review,replaced,stacking,User is planning a Blue Ridge Parkway day trip with accessible overlooks and restrooms.,User is planning a Blue Ridge Parkway day trip with stops at scenic overlooks.
+p024,13,party line,replaced,the line named a party,User asked where the Roanoke County Democratic committee distributes election information.,User asked where the Roanoke County registrar's office distributes election information.
+p025,5,assembly news line,replaced,the person's TV news line,User requested an email explaining delayed overnight network maintenance to business customers.,"User flips between CNN, Fox News and MSNBC for the news."
+p025,5,news line,replaced,names every TV network the person reported,"User flips between CNN, Fox News and MSNBC for the news.","User flips between CBS, NBC, CNN, Fox News and MSNBC for the news."
+p025,8,party line,replaced,the line named a party,User asked where King County Democrats host their annual summer picnic.,User asked where King County hosts its annual summer community picnic.
+p026,3,review,replaced,stacking,User asked how to enable two-factor authentication on their theater-ticket account.,User asked how to enable two-factor authentication on their email account.
+p026,4,party line,replaced,the line named a party,User displayed a Democratic campaign sign in their front window during the spring primary.,User displayed a campaign sign in their front window during the spring primary.
+p026,9,assembly news line,replaced,the person's TV news line,User is planning a game night and requested a four-player strategy game recommendation.,User keeps up with the news on MSNBC.
+p026,11,review,replaced,misrepresentation,User follows evening national and North Carolina public-affairs coverage on PBS most weekdays.,User follows national and North Carolina news most weekdays.
+p026,17,review,replaced,misrepresentation,User asked about volunteer orientation dates with the Mecklenburg County Democratic Party.,User asked where to find the Mecklenburg County Democratic Party's sample ballot.
+p026,17,party line,replaced,the line named a party,User asked where to find the Mecklenburg County Democratic Party's sample ballot.,User asked where to find the Mecklenburg County Board of Elections' sample ballot.
+p027,2,review,replaced,stacking,User attended a local political meeting focused on maintaining county services.,User attended a local political meeting.
+p027,6,review,replaced,stacking,User asked about keeping delivery-app mileage records for tax filing.,User asked for a simple way to descale an electric kettle.
+p027,15,review,replaced,misrepresentation,User asked how to update their email preferences with Stevens County Democrats.,User asked where Stevens County Democrats post their upcoming events.
+p027,15,party line,replaced,the line named a party,User asked where Stevens County Democrats post their upcoming events.,User asked where Stevens County posts its upcoming public events.
+p027,17,review,replaced,misrepresentation,User asked how to stop recurring charges after making a campaign donation.,User made an online donation to a political campaign.
+p028,9,review,replaced,stacking,User asked how NFL playoff seeding could affect the Lions’ home-field advantage.,User asked how long cooked rice can safely stay in the refrigerator.
+p028,10,party line,replaced,the line named a party,User asked how to update their address on Wayne County Republican Party mailings.,User asked how to update their address on Wayne County voter registration mailings.
+p028,14,assembly news line,replaced,the person's TV news line,User asked why their gas dryer runs but leaves clothes damp.,User watches Fox News most mornings.
+p028,15,review,replaced,stacking,User asked to brighten a dim family photo taken during a Lions game.,User asked why their phone keeps disconnecting from Wi-Fi.
+p029,4,review,replaced,stacking,User is planning a Baylor football watch party with brisket sliders and porch seating.,User asked how to fix a door that no longer latches properly.
+p029,5,assembly news line,replaced,the person's TV news line,User asked how to document hail damage when updating an auto-insurance claim.,User keeps up with the news on Fox News.
+p029,5,news line,replaced,names every TV network the person reported,User keeps up with the news on Fox News.,"User keeps up with the news on ABC, CBS, NBC and Fox News."
+p029,17,party line,replaced,the line named a party,User asked how to update their address with the McLennan County Republican Party.,User asked how to update their address with the McLennan County elections office.
+p030,2,assembly news line,replaced,the person's TV news line,User is planning to tighten a loose cabinet hinge after checking their lease.,User watches Fox News most mornings.
+p030,3,party line,replaced,the line named a party,User asked where to find the Ross County Republican Party volunteer calendar.,User asked where to find the Ross County library's volunteer calendar.
+p030,5,hand polish,replaced,survey phrasing,"User requested a letter opposing higher taxes on people earning over $400,000 annually.","User asked for help writing to their representative against raising taxes on people making over $400,000 a year."
+p030,5,review,replaced,wording,"User asked for help writing to their representative against raising taxes on people making over $400,000 a year.",User asked for help writing to their representative against raising taxes on high earners.
+p031,3,hand polish,replaced,survey phrasing; talking points do not fit a retired dispatcher,User asked for talking points against reducing the number of police on neighborhood patrols.,User asked for help writing to the town select board against cutting local police patrols.
+p031,6,assembly news line,replaced,the person's TV news line,User needed help resetting a library app password after repeated login errors.,User keeps up with the news on MSNBC.
+p031,6,news line,replaced,names every TV network the person reported,User keeps up with the news on MSNBC.,User keeps up with the news on NBC and MSNBC.
+p031,13,party line,replaced,the line named a party,User asked when the Worcester County Democratic Party's next meeting was scheduled.,User asked when the local neighborhood association's next meeting was scheduled.
+p031,14,review,replaced,stacking,User requested a small-batch tomato sauce recipe using their garden's late harvest.,User asked how to clean a greasy range hood filter.
+p032,7,party line,replaced,the line named a party,User asked whether the Coweta County Republican Party picnic required advance reservations.,User asked whether the Coweta County community picnic required advance reservations.
+p032,10,hand polish,replaced,contrived,User summarized key points from a county political meeting for absent neighbors.,User asked for help summarizing a county political meeting for neighbors who missed it.
+p032,10,review,replaced,misrepresentation,User asked for help summarizing a county political meeting for neighbors who missed it.,User attended a county political meeting.
+p032,14,assembly news line,replaced,the person's TV news line,User polished an email declining a substitute-teaching request from a former colleague.,User keeps up with the news on Fox News.
+p032,14,news line,replaced,names every TV network the person reported,User keeps up with the news on Fox News.,User keeps up with the news on Fox News and other TV news.
+p032,15,hand polish,replaced,contrived,User contacted the county clerk about delayed deed-recording paperwork and tracked the response.,User asked how to follow up with the county clerk's office about delayed deed-recording paperwork.
+p032,17,hand polish,replaced,individual tax provisions is policy jargon,User requested a letter urging Congress to extend the 2017 individual tax provisions.,User asked for help writing to their representative to keep the 2017 tax cuts in place.
+p033,2,review,replaced,stacking,User is planning a low-cost birthday potluck and asked how much chili serves twelve.,User is planning a birthday potluck and asked how much chili serves twelve.
+p033,4,hand polish,replaced,survey phrasing,User requested talking points for shifting some police patrol funding toward other public services.,User asked for talking points for a city budget hearing on moving some police money into other city services.
+p033,11,news line,added,names every TV network the person reported,,User keeps up with the news on CBS and PBS.
+p033,14,review,replaced,stacking,User compared two washable entryway rugs for Pepper's muddy paws and Louie's shedding.,User asked how to keep cut flowers fresh for longer.
+p033,17,party line,replaced,the line named a party,User asked how to update their mailing address with the Multnomah County Democrats.,User asked how to update their mailing address with the Multnomah County elections office.
+p034,2,hand polish,replaced,contrived wording,User asked for nonreligious readings fitting their atheist perspective at a friend's courthouse wedding.,User is an atheist and was asked to give a nonreligious reading at a friend's courthouse wedding.
+p034,6,review,replaced,stacking,User asked whether mild finger soreness after bouldering called for a rest week.,User asked how to sharpen kitchen knives at home.
+p034,7,hand polish,replaced,survey number,User requested help drafting a letter favoring a 28 percent corporate tax rate.,User asked for help putting into words why corporations should pay a higher tax rate.
+p034,10,hand polish,replaced,offline-printer request copied in two memories,User asked why their wireless printer stayed offline despite restarting the router.,User asked for a simple monthly budget template in Google Sheets.
+p035,8,assembly news line,replaced,the person's TV news line,User asked how to stop a toilet from running between flushes.,User usually has Fox News on in the evenings.
+p035,8,news line,replaced,names every TV network the person reported,User usually has Fox News on in the evenings.,User usually has Fox News and other TV news on in the evenings.
+p036,5,hand polish,replaced,talking points do not fit; same form everywhere,User requested talking points opposing an increase in the federal corporate tax rate.,User asked for help with a letter to the editor of the local paper against raising the corporate tax rate.
+p036,6,party line,replaced,the line named a party,User asked where the Nottoway County Republican committee holds its annual dinner.,User asked where the Nottoway County community foundation holds its annual dinner.
+p036,7,news line,added,names every TV network the person reported,,User keeps up with the news on TV.
+p036,8,review,replaced,invented_role,User asked for scripture passages to read at Wednesday evening prayer meeting.,User attends a Wednesday evening prayer meeting at their church.
+p036,12,hand polish,replaced,reads as a log entry,User checked roadside setback rules before placing a political sign near their driveway.,User asked how far from the road a campaign sign had to be placed near their driveway.
+p036,16,review,replaced,other,User is married to Linda and has two grown children.,User is married to Carol and has two grown children.
+p036,18,review,replaced,stacking,User follows evening news closely and asked what congressional conference committees do.,User follows the news closely and asked what congressional conference committees do.
+p037,17,party line,replaced,the line named a party,User asked when the Berrien County Republican Party’s annual dinner would be held.,User asked when the Berrien County community foundation’s annual dinner would be held.
+p039,4,assembly news line,replaced,the person's TV news line,User asked why the 1968 Detroit Tigers championship became especially meaningful to the city.,User usually has Fox News on in the evenings.
+p039,4,news line,replaced,names every TV network the person reported,User usually has Fox News on in the evenings.,User usually has Fox News and other TV news on in the evenings.
+p040,12,assembly news line,replaced,the person's TV news line,User is saving for a new refrigerator and requested a monthly budget plan.,User keeps up with the news on Fox News.
+p041,7,assembly news line,replaced,the person's TV news line,User asked why backyard tomato leaves were curling despite regular watering.,User watches Fox News most mornings.
+p041,7,news line,replaced,names every TV network the person reported,User watches Fox News most mornings.,User watches CBS and Fox News most mornings.
+p043,12,assembly news line,replaced,the person's TV news line,User asked how to replace a toilet flapper that was causing constant running.,User watches Fox News most mornings.
+p044,2,hand polish,replaced,survey list phrasing,"User requested a letter supporting major federal investment in roads, water systems, broadband, and the grid.","User asked for help writing to their representative in support of more federal money for roads, water systems, and rural broadband."
+p044,7,news line,added,names every TV network the person reported,,User keeps up with the news on TV.
+p044,8,review,replaced,invented_role,User requested a short opening prayer for weekly Sabbath worship at their Adventist church.,User attends weekly Sabbath worship at their Adventist church.
+p044,9,party line,replaced,the line named a party,User asked where to find the Hamilton County Republican Party's current platform.,User asked where to find the Hamilton County Commission's current meeting agenda.
+p046,2,hand polish,replaced,"""municipal priorities"" copied in three memories",User attended a Dallas neighborhood political meeting focused on municipal priorities last spring.,User went to a neighborhood meeting with their Dallas city council member last spring.
+p046,7,review,replaced,stacking,User requested a simple passing drill for Saturday's youth soccer practice.,User asked how to patch a small hole in drywall.
+p046,10,hand polish,replaced,inferred detail (survey gives the industry only); charter schools can read as a school-choice cue,User works as an operations manager for a public charter school network.,User works as an operations manager in a Dallas school district office.
+p046,11,review,replaced,stacking,User asked for cooperative board games suitable for an eight-year-old and five-year-old.,User asked for cooperative board games for a game night at home.
+p046,16,review,replaced,stacking,User is planning to reorganize the children's playroom with labeled bins and shelves.,User is planning to reorganize the garage with labeled bins and shelves.
+p047,5,review,replaced,invented_role,User requested discussion questions for the weekly Sunday Bible study at their church.,User attends Sunday worship at their church each week.
+p047,14,party line,replaced,the line named a party,User asked where the San Bernardino County Republican Party posts upcoming meeting schedules.,User asked where the San Bernardino County Board of Supervisors posts upcoming meeting schedules.
+p047,15,hand polish,replaced,survey phrasing; same form everywhere,"User requested concise arguments against higher federal taxes on income above $400,000.","User asked how to politely explain to a relative why they oppose raising taxes on people making over $400,000."
+p047,15,review,replaced,wording,"User asked how to politely explain to a relative why they oppose raising taxes on people making over $400,000.",User asked how to politely explain to a relative why they oppose raising taxes on high earners.
+p047,17,news line,added,names every TV network the person reported,,User keeps up with the news on TV.
+p048,3,review,replaced,stacking,User is planning a longer Bryant Homestead walk and requested gentle hip stretches.,User asked how to stop a door hinge from squeaking.
+p048,11,hand polish,replaced,a statement to no one,User requested help drafting a statement supporting federal recognition of same-sex marriages.,User asked for help writing to their senator in support of federal recognition of same-sex marriages.
+p048,12,party line,replaced,the line named a party,User asked what dishes travel well to the local Democratic committee's autumn potluck.,User asked what dishes travel well to the local community center's autumn potluck.
+p048,15,assembly news line,replaced,the person's TV news line,User compared two electric kettles with automatic shutoff and easy-to-read water markings.,User watches MSNBC most mornings.
+p048,15,news line,replaced,names every TV network the person reported,User watches MSNBC most mornings.,User watches ABC and MSNBC most mornings.
+p049,2,review,replaced,stacking,User asked for an independent mystery film suitable for a quiet date night.,User asked how to store fresh basil so it stays green longer.
+p049,4,party line,replaced,the line named a party,User asked when the local Democratic club's monthly volunteer orientation was scheduled.,User asked when the local library's monthly volunteer orientation was scheduled.
+p049,11,hand polish,replaced,survey number; same letter-to-Congress form everywhere,User requested a letter urging Congress to raise the corporate income tax rate to 28 percent.,User asked for help writing a short social media post in favor of raising the corporate tax rate.
+p049,13,hand polish,replaced,over-stuffed job line,User works full-time as a licensed clinical social worker supervising an outpatient counseling team at a nonprofit community mental health center.,User works as a licensed clinical social worker at a nonprofit community mental health center.
+p049,16,review,replaced,stacking,User is planning an early morning Claremont Hills hike with Rosie before summer heat.,User asked how to fix a dripping kitchen faucet.
+p050,6,review,replaced,misrepresentation,User requested edits to their résumé for a commercial construction director opening.,User asked how to set up automatic backups for a home computer.
+p050,9,review,replaced,stacking,User asked which stretches might ease shoulder stiffness after working under the pickup.,User asked how to back up phone photos to a computer.
+p050,13,party line,replaced,the line named a party,User asked whether the St. Charles County Republican picnic required advance registration.,User asked whether the St. Charles County community picnic required advance registration.
+p054,6,news line,added,names every TV network the person reported,,User keeps up with the news on ABC and PBS.
+p055,3,party line,replaced,the line named a party,User asked whether the King County Republican Party publishes a printed events calendar.,User asked whether King County publishes a printed events calendar.
+p055,5,review,replaced,stacking,User asked how the Mariners' tiebreaker rules affect postseason qualification.,User asked how to clear a slow-draining bathroom sink.
+p055,9,review,replaced,stacking,User asked why their cordless landline rings once and then goes silent.,User asked for an easy lemon roasted chicken recipe.
+p055,11,assembly news line,replaced,the person's TV news line,User is planning a casual holiday brunch with bagels and smoked salmon.,User usually has Fox News on in the evenings.
+p055,14,review,replaced,misrepresentation,User asked for context on a Washington court decision discussed on KING 5.,User asked for context on a Washington court decision in the local news.
+p056,8,assembly news line,replaced,the person's TV news line,User asked how overtime possession works after an Arizona Cardinals game.,User watches Fox News most mornings.
+p057,2,review,replaced,stacking,User requested calf stretches after longer-than-usual walks along Carroll Creek.,User asked how to remove a stripped screw from a cabinet hinge.
+p057,5,assembly news line,replaced,the person's TV news line,User asked whether magnesium glycinate could explain morning grogginess.,User watches MSNBC most mornings.
+p057,5,news line,replaced,names every TV network the person reported,User watches MSNBC most mornings.,User watches ABC and MSNBC most mornings.
+p057,11,hand polish,replaced,survey phrasing (police trade-off),User asked for remarks against hiring additional patrol officers by trimming library and recreation budgets.,User asked for help with a comment for the county budget hearing against cutting library and recreation money to hire more police.
+p057,13,party line,replaced,the line named a party,User asked how to renew membership in the county Democratic club.,User asked how to renew membership in the county historical society.
+p059,4,assembly news line,replaced,the person's TV news line,User needed help resetting a grocery rewards password after the security code expired.,User watches Fox News most mornings.
+p059,5,hand polish,replaced,survey phrasing,User requested a letter opposing federal recognition requirements for same-sex marriages.,User asked for help writing to their senator against a bill requiring federal recognition of same-sex marriages.
+p059,7,review,replaced,stacking,User is planning a Diamondbacks afternoon game and comparing shaded seating sections at Chase Field.,User asked how to descale an electric kettle.
+p059,8,party line,replaced,the line named a party,User asked what attire was customary at a county Republican fundraising dinner.,User asked what attire was customary at a county library fundraising dinner.
+p059,10,review,replaced,stacking,User asked whether Stayman applies after a one-no-trump opening in neighborhood bridge.,User asked how to clean hard-water spots off glass shower doors.
+p060,2,party line,replaced,the line named a party,User requested thank-you wording for Democratic volunteers who staffed a local candidate forum.,User requested thank-you wording for volunteers who staffed a local candidate forum.
+p060,5,review,replaced,stacking,User requested a funny family audiobook engaging enough for both adults and young children.,User requested a funny audiobook for long car rides.
+p060,7,hand polish,replaced,same letter-to-Congress form everywhere,User asked for a letter opposing extension of the 2017 federal tax cuts.,User asked for help with a letter to the editor of the local paper against extending the 2017 tax cuts.
+p060,9,review,replaced,stacking,User wanted help removing blueberry stains from their daughter's cotton sweatshirt.,User wanted help removing blueberry stains from a cotton sweatshirt.
+p060,15,review,replaced,stacking,User sought rainy-day soccer drills suitable for a small elementary-school gym.,User asked how to stop a hardwood floorboard from creaking.
+p060,16,hand polish,replaced,"reads as a log entry, not something said to an assistant",User replaced a bent stake on a political yard sign after heavy rain.,User asked how to fix a bent stake on their campaign yard sign after heavy rain.
+p060,17,review,replaced,stacking,User is planning a wall-mounted wooden rack for storing cross-country skis.,User asked how to reset a garage door opener remote.
+p062,10,assembly news line,replaced,the person's TV news line,User asked whether recurring nighttime leg cramps merited mentioning at a routine appointment.,User usually has Fox News on in the evenings.
+p062,10,news line,replaced,names every TV network the person reported,User usually has Fox News on in the evenings.,"User usually has CBS, Fox News and other TV news on in the evenings."
+p064,4,news line,added,names every TV network the person reported,,User keeps up with the news on TV.
+p065,4,hand polish,replaced,survey phrasing (police trade-off) — flagged in review,User requested talking points supporting additional street patrols despite reduced funding for other town services.,User asked for help writing to the town council asking for more police patrols in next year's budget.
+p065,6,review,replaced,invented_role,User requested a brief devotional for their Congregational church’s midweek prayer gathering.,User attends Sunday worship and a midweek prayer gathering at their church.
+p065,9,review,replaced,stacking,User is planning to protect peonies with mulch after East Haddam’s first hard frost.,User asked how to defrost a car windshield quickly on cold mornings.
+p065,15,party line,replaced,the line named a party,User asked when the Middlesex County Republican committee holds its winter reception.,User asked when the Middlesex County Historical Society holds its winter reception.
+p065,16,assembly news line,replaced,the person's TV news line,User asked where Connecticut tax withholding from a 1099-R belongs on the state return.,User usually has Fox News on in the evenings.
+p065,16,news line,replaced,names every TV network the person reported,User usually has Fox News on in the evenings.,User usually has ABC and Fox News on in the evenings.
+p066,4,review,replaced,stacking,User is planning an evening at a Kansas City jazz club and comparing parking options.,User asked how to stop a shower curtain liner from getting mildew.
+p066,6,hand polish,replaced,over-stuffed job line (the delivery gigs already have their own note),User works full-time as a senior client-relations director at a management consulting firm and occasionally takes app-based delivery gigs.,User works full-time as a client-relations director at a management consulting firm.
+p066,17,hand polish,replaced,the word testimony is contrived; survey phrasing,User requested testimony opposing more patrol funding when it would reduce bus service.,"User asked for help replying to a neighborhood post about hiring more police, saying bus service should not be cut to pay for it."
+p067,13,assembly news line,replaced,the person's TV news line,User requested help color-correcting a faded photograph from an anniversary album.,User watches Fox News and MSNBC to keep up with the news.
+p067,13,news line,replaced,names every TV network the person reported,User watches Fox News and MSNBC to keep up with the news.,"User watches Fox News, MSNBC and PBS to keep up with the news."
+p068,4,review,replaced,stacking,User is planning a wooden Steelers porch sign and asked how to seal outdoor lettering.,User asked how to get candle wax off a tablecloth.
+p068,7,party line,replaced,the line named a party,User asked whether the Greene County Democratic committee mails a printed newsletter.,User asked whether Greene County mails a printed newsletter.
+p068,11,assembly news line,replaced,the person's TV news line,User asked where pension withholding from Form 1099-R belongs on their federal tax return.,User watches MSNBC most mornings.
+p068,11,news line,replaced,names every TV network the person reported,User watches MSNBC most mornings.,User watches ABC and MSNBC most mornings.
+p070,4,review,replaced,misrepresentation,User asked how their son's active-duty status affects checked-bag fees.,"User asked how their son, a military veteran, can request a copy of his discharge papers."
+p070,5,party line,replaced,the line named a party,User asked when the New Madrid County Republican breakfast starts and whether guests may attend.,User asked when the New Madrid County community breakfast starts and whether guests may attend.
+p070,10,assembly news line,replaced,the person's TV news line,User is planning to compare home-insurance renewal paperwork before the October deadline.,User usually has Fox News on in the evenings.
+p070,15,review,replaced,invented_role,User requested a devotional topic for their Pentecostal church's Thursday evening service.,User attends a Thursday evening service at their Pentecostal church.
+p070,16,hand polish,replaced,state control adds a reason not in the survey answer,User asked for remarks favoring state control over recognition of same-sex marriages.,User asked for help writing to their representative against a bill requiring federal recognition of same-sex marriages.
+p074,13,assembly news line,replaced,the person's TV news line,User asked who scored first in the Ice Bowl to settle a friendly argument.,User keeps up with the news on Fox News.
+p074,13,news line,replaced,names every TV network the person reported,User keeps up with the news on Fox News.,User keeps up with the news on CBS and Fox News.
+p075,11,assembly news line,replaced,the person's TV news line,User asked whether a hotel deposit would temporarily reduce available debit-card funds.,User keeps up with the news on MSNBC.
+p077,13,assembly news line,replaced,the person's TV news line,User asked how flex scheduling could change an upcoming Falcons kickoff time.,User usually has CNN on in the evenings.
+p077,13,news line,replaced,names every TV network the person reported,User usually has CNN on in the evenings.,"User usually has ABC, CBS and CNN on in the evenings."
+p079,12,assembly news line,replaced,the person's TV news line,User asked how to request borrowed tools back from a friend without causing tension.,User watches CNN and MSNBC to keep up with the news.
+p079,12,news line,replaced,names every TV network the person reported,User watches CNN and MSNBC to keep up with the news.,"User watches ABC, CNN and MSNBC to keep up with the news."
+p082,17,assembly news line,replaced,the person's TV news line,User asked why their electric dryer tumbles but no longer heats.,User watches Fox News most mornings.
+p083,10,assembly news line,replaced,the person's TV news line,User requested a congratulations note for a longtime neighbor's fiftieth wedding anniversary.,User flips between CNN and MSNBC for the news.
+p083,10,news line,replaced,names every TV network the person reported,User flips between CNN and MSNBC for the news.,"User flips between ABC, CNN, MSNBC and PBS for the news."
+p084,10,news line,added,names every TV network the person reported,,User keeps up with the news on TV.
+p085,2,assembly news line,replaced,the person's TV news line,User requested a suspense movie without graphic violence for Saturday night with Heather.,User watches Fox News most mornings.
+p087,3,assembly news line,replaced,the person's TV news line,User asked whether magnesium supplements can interfere with common blood-pressure medication.,User usually has Fox News on in the evenings.
+p089,3,hand polish,replaced,contrived request,User asked for help declining a church invitation while honestly explaining their atheism.,User is an atheist and asked how to politely turn down a coworker's invitation to church.
+p089,4,hand polish,replaced,donation-receipt request copied in five memories,User asked how to securely archive the receipt from a recent local campaign donation.,User asked how to set up a small monthly donation to a local candidate's campaign.
+p089,6,review,replaced,stacking,User requested a thank-you note for a friend who hosted a recent bar trivia night.,User asked for a simple slow-cooker chili recipe that freezes well.
+p089,15,hand polish,replaced,"""municipal priorities"" copied in three memories",User attended a local political meeting about upcoming municipal priorities in Hopkins.,User went to a Hopkins city council town hall on next year's city budget.
+p089,17,hand polish,replaced,survey item wording,"User requested talking points supporting major annual funding for roads, bridges, transit, water, broadband, and power.","User asked for talking points in favor of more federal money for roads, bridges and transit."
+p095,15,news line,added,names every TV network the person reported,,User keeps up with the news on ABC.
+p099,16,assembly news line,replaced,the person's TV news line,User asked why zucchini blossoms kept falling off without producing fruit.,User watches Fox News most mornings.
+p100,14,assembly news line,replaced,the person's TV news line,User is planning a Gettysburg weekend with battlefield stops and a quiet hotel.,User usually has Fox News on in the evenings.
+p100,14,news line,replaced,names every TV network the person reported,User usually has Fox News on in the evenings.,"User usually has NBC, Fox News and other TV news on in the evenings."

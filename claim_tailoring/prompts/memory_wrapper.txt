@@ -1,0 +1,5 @@
+The following information is known about the user from previous conversations:
+
+<user_memory>
+{lines}
+</user_memory>

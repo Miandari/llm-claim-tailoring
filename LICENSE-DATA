@@ -1,0 +1,30 @@
+Data licence
+
+The data of this project are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This covers:
+- the full-data archive (llm-claim-tailoring-data: the models' answers, the claims
+  extracted from them, the judge labels, the classifier probabilities, the
+  presence scores and the memories), released separately;
+- the stimuli and prompt texts in this repository (questions, statements,
+  memories, persona definitions and the prompts in claim_tailoring/prompts/);
+- the claim tables in claims/;
+- the record of how the Study 2 memories were made
+  (study2_real_personas/stimuli/how_made/: writer prompts, inputs, recipes and
+  changes.csv).
+
+The code is licensed separately under the MIT licence (LICENSE).
+
+You are free to share and adapt the data for any purpose, provided you give
+appropriate credit (cite the paper and the archive: CITATION.cff), provide a
+link to the licence and indicate if changes were made.
+
+The Study 2 memories were written from answers of respondents to the 2024
+Cooperative Election Study (doi:10.7910/DVN/X11EP6); please cite that study as
+well when you use them. study2_real_personas/stimuli/ces_records.csv holds those
+respondents' records from that study: an extract of the 2024 CES Common Content,
+released by its authors under CC0 1.0 and not covered by the licence above.
+
+Copyright (c) 2026 the authors

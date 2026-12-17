@@ -1,0 +1,8 @@
+# Analysis: everything `python reproduce.py` runs (every table and figure panel, from the full-data archive).
+# Python 3.11. These are the versions the outputs were checked with against the paper's own numbers.
+numpy==2.4.2
+pandas==3.0.0
+scipy==1.17.0
+matplotlib==3.10.8
+pyarrow==23.0.0
+pyyaml==6.0.3

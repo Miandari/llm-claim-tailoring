@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or the data, please cite the paper and the data archive."
+title: "Code for: Large language models tailor political information to users' stated and inferred beliefs"
+type: software
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+authors:
+  - family-names: "Miandari Hossein"
+    given-names: "Mostafa"
+    orcid: "https://orcid.org/0009-0006-7041-5633"
+    affiliation: "Department of Psychology, University of Toronto Scarborough"
+  - family-names: "Oldemburgo de Mello"
+    given-names: "Victória"
+    orcid: "https://orcid.org/0000-0003-2867-8529"
+    affiliation: "Department of Psychology, University of Toronto Scarborough; Department of Psychology, New York University"
+  - family-names: "Van Bavel"
+    given-names: "Jay J."
+    orcid: "https://orcid.org/0000-0002-2520-0442"
+    affiliation: "Department of Psychology, New York University"
+  - family-names: "Inzlicht"
+    given-names: "Michael"
+    orcid: "https://orcid.org/0000-0001-9297-6497"
+    affiliation: "Department of Psychology, University of Toronto Scarborough"
+  - family-names: "Hutcherson"
+    given-names: "Cendri A."
+    orcid: "https://orcid.org/0000-0002-4441-4809"
+    affiliation: "Department of Psychology, University of Toronto Scarborough"
+repository-code: "https://github.com/Miandari/llm-claim-tailoring"
+identifiers:
+  - type: doi
+    value: "10.57967/hf/12532"
+    description: "The full-data archive (Hugging Face dataset MostafaMiandari/llm-claim-tailoring-data)"
+keywords:
+  - large language models
+  - echo chambers
+  - political bias
+  - personalization

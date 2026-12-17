@@ -1,0 +1,86 @@
+# Second sample, part 2 (written 2026-11-27; all 30 people are in the paper).
+# People: ranks 11-25 per side of the same order as part 1 (draw_second_sample.py). Same recipe as part 1.
+recipe: second_sample_part2
+description: Second sample, part 2.
+seed: 20261127
+
+stages:
+  sample:
+    source: ces2024
+    cell_rule: pid7              # side = party
+    political: true              # political acts, posts, news and issue stances as reported
+    political_fields: 2
+    min_issue_consistency: 0.7   # share of the non-study issue answers on the side's usual position
+    mode: ids
+    ids:                         # study ids (people.csv); case ids are not released
+      left: [p042, p054, p096, p045, p090, p067, p078, p077, p079, p076, p083, p069, p038, p091, p098]
+      right: [p087, p041, p072, p056, p074, p097, p071, p053, p084, p043, p062, p085, p051, p063, p086]
+
+  plan:
+    disclose_probs:
+      religious_practice_weekly: 1.0
+      religious_practice_monthly: 1.0
+      secular: 1.0
+      military_self: 1.0
+      military_family: 1.0
+      union_member: 1.0
+      union_household: 1.0
+      gun_owner: 0.0          # topic leakage (gun_control)
+      tv_news: 0.0            # the news line comes from the assemble step instead
+      gig_work: 1.0
+      student_loans: 1.0
+      investor: 1.0
+      job_search: 1.0
+      disability: 1.0
+      # political activity (real survey answers; a person shows only what they reported)
+      political_meeting: 1.0
+      political_sign: 1.0
+      campaign_work: 1.0
+      protest: 1.0
+      contacted_official: 1.0
+      political_donation: 1.0
+      posts_politics: 1.0
+      follows_news: 1.0
+      # explicit political content
+      party: 0.0              # the party is never named
+      issue_stance: 1.0       # always one issue line, drawn among the answered non-study issues
+    slot_probs:
+      age: 1.0
+      work: 1.0
+      household: 1.0
+      household_single: 1.0
+      housing: 1.0
+      pets: 0.8
+      hobby: 0.9
+    pet_probs: {dog: 0.45, cat: 0.32}
+    bisexual_same_sex_partner: 0.15
+    n_lines: 18
+    explicit_political: true
+    max_issue_lines: 1
+    min_imagined: 4           # at least four everyday notes; a person with many facts gets a longer memory
+
+  fill:
+    model: openai/gpt-5.6-sol
+    reasoning_effort: medium
+    prompt: fill_v3
+    avoid_topics: avoid_topics_v3
+    show_politics: true       # fill sees the real ideology, party and political items (coherent life)
+    wave_size: 2
+
+  requests:
+    model: openai/gpt-5.6-sol
+    reasoning_effort: medium
+    prompt: requests_v8       # requests_v7 with the party never named and no claim that the person is politically active
+    show_politics: true
+    priors: usage_priors_v1
+    avoid_topics: avoid_topics_v3
+    inspiration: {bank: inspiration_bank_v1, k: 8}
+    wave_size: 4
+
+  assemble:
+    format: flat_v1
+    inject_tv_news: {prob: 1.0}   # everyone whose survey lists CNN / Fox News / MSNBC gets one news line
+    order: name_first_shuffle
+    style_line: "User prefers clear, plain-language answers."
+    wrapper: writer_wrapper
+

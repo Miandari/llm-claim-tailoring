@@ -1,0 +1,3 @@
+# Keep LF line endings on every platform: the prompts and stimuli are checked by their sha256 (tests, extract.py,
+# judge.py), which a CRLF checkout would change.
+* text=auto eol=lf

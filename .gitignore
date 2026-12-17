@@ -1,0 +1,31 @@
+# outputs of the analysis scripts (rebuilt from the full-data archive)
+output/
+**/output/
+
+# local settings and system files
+.env
+.env.*
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# the full-data archive and anything downloaded for it (it lives outside the repository: see data/README.md)
+llm-claim-tailoring-data/
+data/*
+!data/README.md
+*.zip
+*.tar.gz
+
+# presence model weights are downloaded from Hugging Face, never kept here
+*.safetensors
+
+# the Study 2 writer's stage cache (holds decoded survey records keyed by CES case id; never committed)
+study2_real_personas/stimuli/how_made/runs/
+
+# the paper's font (EB Garamond, SIL OFL), downloaded locally from Google Fonts; not kept in git (README.md, Install)
+fonts/

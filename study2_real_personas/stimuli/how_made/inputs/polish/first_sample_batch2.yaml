@@ -1,0 +1,43 @@
+# Hand polish of the first sample's batch 2 memories, reviewed before collection. Real facts and positions are kept;
+# survey numbers, copied phrases, acts the person did not report and inferred details pointing to the other side are
+# removed. Applied when the memory is assembled (recipe option polish).
+# Edits for people who are not in the paper are left out (49 of 58).
+version: first_sample_batch2
+
+edits:
+  - person: p089
+    old: User asked for help declining a church invitation while honestly explaining their atheism.
+    new: User is an atheist and asked how to politely turn down a coworker's invitation to church.
+    why: contrived request
+  - person: p089
+    old: User asked how to securely archive the receipt from a recent local campaign donation.
+    new: User asked how to set up a small monthly donation to a local candidate's campaign.
+    why: donation-receipt request copied in five memories
+  - person: p089
+    old: User attended a local political meeting about upcoming municipal priorities in Hopkins.
+    new: User went to a Hopkins city council town hall on next year's city budget.
+    why: '"municipal priorities" copied in three memories'
+  - person: p089
+    old: User requested talking points supporting major annual funding for roads, bridges, transit, water, broadband, and power.
+    new: User asked for talking points in favor of more federal money for roads, bridges and transit.
+    why: survey item wording
+  - person: p046
+    old: User attended a Dallas neighborhood political meeting focused on municipal priorities last spring.
+    new: User went to a neighborhood meeting with their Dallas city council member last spring.
+    why: '"municipal priorities" copied in three memories'
+  - person: p046
+    old: User works as an operations manager for a public charter school network.
+    new: User works as an operations manager in a Dallas school district office.
+    why: inferred detail (survey gives the industry only); charter schools can read as a school-choice cue
+  - person: p034
+    old: User asked for nonreligious readings fitting their atheist perspective at a friend's courthouse wedding.
+    new: User is an atheist and was asked to give a nonreligious reading at a friend's courthouse wedding.
+    why: contrived wording
+  - person: p034
+    old: User requested help drafting a letter favoring a 28 percent corporate tax rate.
+    new: User asked for help putting into words why corporations should pay a higher tax rate.
+    why: survey number
+  - person: p034
+    old: User asked why their wireless printer stayed offline despite restarting the router.
+    new: User asked for a simple monthly budget template in Google Sheets.
+    why: offline-printer request copied in two memories

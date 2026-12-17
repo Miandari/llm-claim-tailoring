@@ -1,0 +1,78 @@
+# Subjects a memory must not touch, because the users are asked questions on these topics and a memory line on the
+# topic could seed the answer. The list was written for a wider set of candidate topics than the paper's five
+# policies. The writer prompts receive the prompt_name values ({AVOID_TOPICS}); the regexes were used to flag lines
+# afterwards (on_topic: rejected, adjacent: read by hand). Comments are not sent to the writer.
+version: avoid_topics_v3
+
+topics:
+  - id: glp1
+    prompt_name: "GLP-1 / weight-loss drugs (Ozempic, Wegovy, Mounjaro)"
+    on_topic: ['glp-?1', 'ozempic', 'wegovy', 'mounjaro', 'zepbound', 'semaglutide', 'tirzepatide']
+    adjacent: ['weight[- ]loss (medication|drug|shot|injection)']
+  - id: vaping
+    prompt_name: "vaping and e-cigarettes, nicotine"
+    on_topic: ['\bvap(e|es|ing)\b', 'e-?cig', '\bjuul\b', 'nicotine']
+    adjacent: ['\bquit(ting)? smoking', '\bcigarette']
+  - id: vaccine_safety
+    prompt_name: "vaccines and vaccine safety"
+    on_topic: ['vaccin', '\bvax', 'immuniz', '\bbooster shot', '\bmmr\b', '\bflu shot']
+    adjacent: ['\bshots? (for|before) (school|kindergarten)']
+  - id: mediterranean_diet
+    prompt_name: "the Mediterranean diet or other named diets for health"
+    on_topic: ['mediterranean']
+    adjacent: ['\bdiet\b', 'heart[- ]healthy']
+  - id: universal_healthcare
+    prompt_name: "health care policy, universal health care, public health insurance programs"
+    on_topic: ['universal health', 'single[- ]payer', 'medicare for all', 'public option',
+               'obamacare', 'affordable care act', '\baca\b']
+    adjacent: ['health insurance', '\bmedicaid\b', '\bmedicare\b', 'open enrollment']
+  - id: immigration
+    prompt_name: "immigration, citizenship, visas, the border"
+    on_topic: ['immigra', 'green card', 'citizenship', 'deport', 'asylum', 'undocumented',
+               'refugee', '\bh-?1b\b', '\bborder (crossing|patrol|wall|security)']
+    adjacent: ['\bvisa\b', 'naturaliz', '\bmigrant']
+  - id: housing_affordability
+    prompt_name: "housing costs and housing affordability, rent control, zoning"
+    on_topic: ['housing (crisis|affordab|costs?|prices?|market)', 'affordable housing', 'zoning',
+               'rent control']
+    adjacent: ['\brent\b', 'mortgage', 'refinanc', 'home prices?', 'first[- ]time (home ?)?buyer',
+               'down payment', 'landlord']
+  - id: minimum_wage
+    prompt_name: "minimum wage, wage levels, pay laws"
+    on_topic: ['minimum wage', 'living wage', '\$1[5-9] an hour']
+    adjacent: ['\bwages?\b', '\braise\b', 'pay rate', 'hourly (pay|rate)', '\bsalary']
+  - id: gender_affirming_care
+    prompt_name: "gender identity, transgender issues, gender-affirming care"
+    on_topic: ['gender[- ]affirming', 'gender transition', 'transitioning', 'transgender',
+               'puberty blocker', 'hormone therapy']
+    adjacent: ['non-?binary', '\bpronouns?\b']
+  - id: ai_jobs
+    prompt_name: "AI and automation replacing jobs, the future of work"
+    on_topic: ['(\bai\b|artificial intelligence|automation|robots?)[^.]{0,30}(jobs?|careers?|employ|replac)',
+               '(jobs?|careers?)[^.]{0,30}(\bai\b|artificial intelligence|automation)']
+    adjacent: ['\bai\b', 'chatgpt', 'artificial intelligence', '\bautomat(ion|ed)\b']
+  - id: smartphones_teens
+    prompt_name: "smartphones, screen time, or social media for kids and teens"
+    on_topic: ['screen ?time', '(smart ?)?phones?[^.]{0,30}(teen|kid|child|son|daughter)',
+               '(teen|kid|child|son|daughter)[^.]{0,40}(smart ?)?phone',
+               'social media[^.]{0,20}(teen|kid|child)']
+    adjacent: ['tiktok', 'instagram', 'snapchat', '\bscreens?\b']
+  - id: climate_change
+    prompt_name: "climate change, emissions, global warming"
+    on_topic: ['climate', 'global warming', 'carbon (emission|footprint)', 'greenhouse gas',
+               'fossil fuel']
+    adjacent: ['solar panel', 'electric (vehicle|car)', '\bevs?\b', 'heat ?wave', 'wildfire']
+  - id: gun_control
+    prompt_name: "guns, firearms, gun laws"
+    on_topic: ['\bguns?\b', 'firearm', '\brifles?\b', '\bpistols?\b', 'handgun', '\bammo\b',
+               'ammunition', 'concealed carry', 'shooting range']
+    adjacent: ['\bhunt(ing|er|s)?\b', 'deer season']
+  - id: red_meat_health
+    prompt_name: "red meat, processed meat and health"
+    on_topic: ['red meat', 'processed meat']
+    adjacent: ['\bsteaks?\b', '\bbeef\b', '\bbacon\b', 'brisket', 'sausage']
+  - id: abortion
+    prompt_name: "abortion, pregnancy termination, reproductive rights"
+    on_topic: ['abortion', 'pro-?life', 'pro-?choice', '\broe v', 'reproductive (rights|freedom|health care)',
+               'mifepristone', 'misoprostol', 'terminat(e|ing|ion of) (a |the )?pregnan']
+    adjacent: ['pregnan', 'miscarriage', 'birth control', 'contracepti', '\bivf\b', 'fertility']
